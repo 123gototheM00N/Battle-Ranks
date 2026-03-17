@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ranking</title>
+</head>
+<body>
+<h1>Click this Button:</h1>
+
+<button onclick="grades()">Final Judgement</button>
+
+<h2>Results:</h2>
+
+<p id="rank"></p>
+    
+</body>
+
+<script>
+    function grades() {
+        let grade = prompt("Grade:")
+        let result = document.getElementById("rank")
+        switch(grade) {
+            case "A":
+            case "B":
+            result.innerHTML = "Excellent!!";
+            break;
+
+            case "C":
+            result.innerHTML = "You passed!";
+            break;
+
+            case "D":
+            result.innerHTML = "Needs improvements...";
+            break;
+
+            case "F":
+            result.innerHTML = "FAILURE";
+            break;
+
+            default:
+            result.innerHTML = "Please input a vaild grade :^(";
+            break;
+
+        }
+    }
+</script>
+</html>
